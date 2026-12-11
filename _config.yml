@@ -1,0 +1,68 @@
+# Raymond Blythe — Home Lab & Network Builds
+# GitHub Pages compatible: Minimal Mistakes as a remote theme (dark skin).
+# No GitHub Actions workflow needed; Pages builds this from the main branch.
+remote_theme: "mmistakes/minimal-mistakes@4.27.3"
+minimal_mistakes_skin: "dark"
+
+title: "Raymond Blythe — Home Lab & Network Builds"
+subtitle: "Documenting a home network and lab build, step by step"
+description: >-
+  Build logs for a pfSense home network and a Linux home lab,
+  written up as I go — the steps, the diagrams, and what broke along the way.
+url: "https://funkypenquin.github.io"
+baseurl: ""
+locale: "en-US"
+timezone: America/New_York
+search: true
+breadcrumbs: false
+
+author:
+  name: "Raymond Blythe"
+  bio: "Air Force veteran moving into cybersecurity and IT. B.S. Computer Science – Cybersecurity (ECPI, 2025), CompTIA Security+, active Secret clearance."
+  location: "Virginia, USA"
+  email: "raymondblythe@gmail.com"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/funkypenquin"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:raymondblythe@gmail.com"
+
+include:
+  - _pages
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-include-cache
+
+paginate: 10
+paginate_path: /page:num/
+
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      show_date: true
+      toc: true
+      toc_sticky: true
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
