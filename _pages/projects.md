@@ -12,6 +12,9 @@ permalink: /projects/
 - **Mac mini Linux home lab** — a late-2012 Mac mini (Core i5, 16 GB RAM)
   being repurposed as a dedicated Linux lab host for virtualization and
   Ansible practice.
+- **3D-printed 10-inch mini rack** — a printed rack, sized for mini PCs and
+  small switches, that will sit inside the main rack to organize the smaller
+  components.
 
 ## Planned
 
